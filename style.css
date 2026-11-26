@@ -5,26 +5,43 @@ html,
 body {
   height: 100%;
   width: 100%;
+  /* min-height: 100vh; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .card {
-  width: 450px;
+  width: 400px;
   height: 250px;
   background: linear-gradient(#f8f8f8, #fff);
   overflow: hidden;
   box-shadow: 0 8px 16px -8px gray;
   border-radius: 6px;
   position: relative;
+  margin: 10px;
 }
 
 .card .left-info {
   float: left;
   width: 150px;
   height: 100%;
-  background-color: var(--background-color);
+  /* background-color: var(--background-color); */
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: space-evenly;
+}
+.card .left-info.first {
+  background-color: var(--background-color);
+}
+.card .left-info.second {
+  background-color: blue;
+}
+.card .left-info.third {
+  background-color: red;
+}
+.card .left-info.fourth {
+  background-color: gray;
 }
 
 .card .left-info img {
@@ -73,3 +90,14 @@ body {
 .fa-linkedin-square:hover {
   color: red;
 }
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* @media screen and (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+} */
