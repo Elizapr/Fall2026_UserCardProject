@@ -1,0 +1,75 @@
+:root {
+  --background-color: rgb(207, 127, 7);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.card {
+  width: 450px;
+  height: 250px;
+  background: linear-gradient(#f8f8f8, #fff);
+  overflow: hidden;
+  box-shadow: 0 8px 16px -8px gray;
+  border-radius: 6px;
+  position: relative;
+}
+
+.card .left-info {
+  float: left;
+  width: 150px;
+  height: 100%;
+  background-color: var(--background-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.card .left-info img {
+  height: 100px;
+  width: auto;
+}
+
+.card .right-info {
+  width: calc(100% - 150px);
+  height: 100%;
+  float: right;
+}
+
+#user-level,
+#user-point {
+  color: white;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 100px;
+  padding: 5px 10px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.card .right-info header h1 {
+  text-align: center;
+}
+#user-description {
+  padding: 0 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+.card .right-info .linkedin-link {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.fa-linkedin-square {
+  font-size: 36px;
+}
+
+.fa-linkedin-square:hover {
+  color: red;
+}
