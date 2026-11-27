@@ -5,10 +5,29 @@ html,
 body {
   height: 100%;
   width: 100%;
-  /* min-height: 100vh; */
   display: flex;
   align-items: center;
   justify-content: center;
+}
+/* If want the layout in 2*2 grid */
+/* .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+} */
+/* When using grid its hard to fit in small screen so making it responsive by following */
+/* @media screen and (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+} */
+/* Simple way to wrap the items in 4 grids and also maintain responsiveness */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 50%;
+  justify-content: center;
+  margin: auto;
+  gap: 20px;
 }
 .card {
   width: 400px;
@@ -90,14 +109,3 @@ body {
 .fa-linkedin-square:hover {
   color: red;
 }
-
-.container {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-/* @media screen and (max-width: 768px) {
-  .container {
-    grid-template-columns: 1fr;
-  }
-} */
