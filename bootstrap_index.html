@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Demo</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <!-- 1. External icon Library (Font Awesome) FIRST -->
+    <!-- <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    /> -->
+    <!-- 2. Internal stylesheet must be last so it can override external styles -->
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+  </head>
+  <body class="p-3">
+    <ul class="nav justify-content-end">
+      <li class="nav-item">
+        <a class="nav-link active" href="#">Home</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">Contact</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#">About Us</a>
+      </li>
+    </ul>
+    <br />
+    <div class="container">
+      <div class="row g-2">
+        <div style="background: purple" class="col-md-6 col-lg-3">
+          <div style="background: purple" class="row">Row1</div>
+          <div style="background: pink" class="row">Row2</div>
+        </div>
+        <div style="background: teal" class="col-auto col-lg-3">
+          <p>Col-md-3 here</p>
+        </div>
+        <div style="background: orange" class="col-md-6 col-lg-3">
+          <p>Col-md-3 here</p>
+        </div>
+        <div style="background: firebrick" class="col-md-6 col-lg-3">
+          <p>Col-md-3 here</p>
+        </div>
+      </div>
+    </div>
+    <br />
+    <div class="container">
+      <div class="row g-5">
+        <div style="background: purple" class="col-md-3">
+          <p>Col-md-3 here</p>
+        </div>
+        <div style="background: teal" class="col-md-3">
+          <p>Col-md-3 here</p>
+        </div>
+        <div style="background: orange" class="col-md-3">
+          <p>Col-md-3 here</p>
+        </div>
+        <div style="background: firebrick" class="col-md-3">
+          <p>Col-md-3 here</p>
+        </div>
+      </div>
+      <div class="row">
+        <div style="background: green" class="col-6"><p>Col-6 here</p></div>
+        <div style="background: gold" class="col-6"><p>Col-6 here</p></div>
+      </div>
+      <div class="row">
+        <div style="background: green" class="col-9"><p>Col-9 here</p></div>
+        <div style="background: gold" class="col-3"><p>Col-3 here</p></div>
+      </div>
+      <div class="row">
+        <div style="background: green" class="col-3"><p>Col-3 here</p></div>
+        <div style="background: gold" class="col-9"><p>Col-9 here</p></div>
+      </div>
+      <div class="row">
+        <div style="background: gold" class="col-3"><p>Col-3 here</p></div>
+        <div style="background: green" class="col-6"><p>Col-6 here</p></div>
+        <div style="background: gold" class="col-3"><p>Col-3 here</p></div>
+      </div>
+    </div>
+    <br />
+    <div style="background: tomato" class="container">
+      <span>Container</span>
+    </div>
+    <div style="background: green" class="container-sm">
+      <span>Container-sm</span>
+    </div>
+    <div style="background: palevioletred" class="container-md">
+      <span>Container-md</span>
+    </div>
+    <div style="background: teal" class="container-lg">
+      <span>Container-lg</span>
+    </div>
+    <div style="background: tan" class="container-xl">
+      <span>Container-xl</span>
+    </div>
+    <div style="background: gold" class="container-fluid">
+      <span>Container-fluid</span>
+    </div>
+    <br />
+    <h1
+      class="text-primary text-center border-top border-start border-primary border-5 p-3"
+    >
+      This is text-primary
+    </h1>
+    <h1
+      class="text-secondary text-center border-bottom border-end border-secondary border-5 p-3"
+    >
+      This is text-secondary
+    </h1>
+    <h2
+      class="text-success text-center border-top border-bottom border-success border-4 p-3"
+    >
+      This is text-success
+    </h2>
+    <h2
+      class="text-info text-center border-start border-end border-info border-4 p-3"
+    >
+      This is text-info
+    </h2>
+    <h3 class="text-danger text-center border border-danger border-3 p-3">
+      This is text-danger
+    </h3>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-warning">Warning</button>
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-info">Info</button>
+    <button class="btn btn-link">Link</button>
+    <br />
+    <br />
+    <div class="btn-group" role="group" aria-label="Basic outlined example">
+      <button type="button" class="btn btn-outline-primary">Left</button>
+      <button type="button" class="btn btn-outline-primary">Middle</button>
+      <button type="button" class="btn btn-outline-primary">Right</button>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
