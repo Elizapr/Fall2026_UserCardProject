@@ -132,7 +132,7 @@ function decrementPoints(name) {
 
 function sortUsers() {
   // const property = document.getElementById("sortBy").value;
-  $property = $("#sortBy").val();
+  const $property = $("#sortBy").val();
   allUsers.sort((a, b) => {
     // bigger one goes to back
     // if (a[property] > b[property]) return 1;
